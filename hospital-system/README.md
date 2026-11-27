@@ -17,17 +17,6 @@ Una base de datos `hospital_system` con 6 tablas:
 - **consultas** — lo que se atendió en cada cita, con diagnóstico
 - **recetas** — medicamentos recetados en cada consulta
 
-## Nivel inicial
-
-- CREATE TABLE, tipos de datos, PRIMARY KEY y FOREIGN KEY
-- NOT NULL, UNIQUE y DEFAULT
-
-## Nivel intermedio
-
-- CHECK en el estado de la cita
-- Vistas: citas por médico, consultas por especialidad
-- Función y trigger que bloquea citas en el pasado o con un médico inactivo
-
 ## Estructura
 
 ```
