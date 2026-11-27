@@ -29,3 +29,5 @@ hospital-system/
 ```
 
 Estado: en construcción.
+
+Autor: José de Jesús Campos García
